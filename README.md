@@ -6,13 +6,6 @@
 [circleci-url]: https://circleci.com/gh/nestjs/nest
 <br>
 
-## Microservices Backend Test - Order System
-
-This project is a technical test for Backend Developer candidates. It
-simulates a distributed system using microservices architecture with
-asynchronous communication via RabbitMQ.
-
-<br>
 
 ## 📦 Services Overview
 
